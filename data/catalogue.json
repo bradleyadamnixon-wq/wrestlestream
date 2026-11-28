@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-11-27T21:19:21Z",
+  "generated_at": "2026-11-28T20:06:58Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-gZTpdQMGIZQ",
+      "platform": "youtube",
+      "video_id": "gZTpdQMGIZQ",
+      "title": "PAC vs Amazing Red Was A Dream Match Come True ! ⏪RevPro Throwback",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-11-28T14:00:05+00:00",
+      "type": "Match / segment",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=gZTpdQMGIZQ",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-o3Lw-Ssz-oM",
+      "platform": "youtube",
+      "video_id": "o3Lw-Ssz-oM",
+      "title": "GHC Jr Heavyweight Championship: AMAKUSA (c) vs Daiki Odashima",
+      "promotion": "Pro Wrestling NOAH",
+      "source_id": "noah",
+      "country": "Japan",
+      "published": "2026-11-28T00:17:16+00:00",
+      "type": "Match / segment",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=o3Lw-Ssz-oM",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-s89lJNvyd-c",
       "platform": "youtube",
