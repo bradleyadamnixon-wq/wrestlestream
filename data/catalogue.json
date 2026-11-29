@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-11-28T20:06:58Z",
+  "generated_at": "2026-11-29T07:30:03Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-pkNRiyM42oA",
+      "platform": "youtube",
+      "video_id": "pkNRiyM42oA",
+      "title": "Killer Kross vs. Josh Bishop Last Man Standing! | MLW Fusion on Thanksgiving (Full Episode)",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-11-28T23:00:10+00:00",
+      "type": "Full show",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=pkNRiyM42oA",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-gZTpdQMGIZQ",
       "platform": "youtube",
@@ -225,21 +240,6 @@
       "type": "Match / segment",
       "duration_seconds": null,
       "url": "https://www.youtube.com/watch?v=HVaVp8RLZtE",
-      "is_live": false,
-      "embed_allowed": true
-    },
-    {
-      "id": "yt-pkNRiyM42oA",
-      "platform": "youtube",
-      "video_id": "pkNRiyM42oA",
-      "title": "Killer Kross vs. Josh Bishop Last Man Standing! | MLW Fusion on Thanksgiving (Full Episode)",
-      "promotion": "MLW",
-      "source_id": "mlw",
-      "country": "USA",
-      "published": "2026-11-24T23:32:48+00:00",
-      "type": "Full show",
-      "duration_seconds": null,
-      "url": "https://www.youtube.com/watch?v=pkNRiyM42oA",
       "is_live": false,
       "embed_allowed": true
     },
