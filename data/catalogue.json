@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-11-29T07:30:03Z",
+  "generated_at": "2026-11-29T20:33:43Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-ZHo243QUCrI",
+      "platform": "youtube",
+      "video_id": "ZHo243QUCrI",
+      "title": "Think Twice Before Wrestling Luke Jacobs ☠️ | REVPRO",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-11-29T15:24:48+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=ZHo243QUCrI",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-pkNRiyM42oA",
       "platform": "youtube",
