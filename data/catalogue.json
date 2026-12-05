@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-05T07:49:44Z",
+  "generated_at": "2026-12-05T20:31:48Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-Dt_l2OD3txA",
+      "platform": "youtube",
+      "video_id": "Dt_l2OD3txA",
+      "title": "Zack Sabre Jr Tried His Best... | REVPRO",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-05T14:00:38+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=Dt_l2OD3txA",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-FoQi6dAKISM",
       "platform": "youtube",
