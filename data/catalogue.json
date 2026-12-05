@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-04T20:52:55Z",
+  "generated_at": "2026-12-05T07:49:44Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-FoQi6dAKISM",
+      "platform": "youtube",
+      "video_id": "FoQi6dAKISM",
+      "title": "Matt Riddle vs. Austin Aries | 2026 OPERA CUP FINAL (NO TIME LIMIT!) | MLW Fusion (Full Episode)",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-05T01:12:38+00:00",
+      "type": "Full show",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=FoQi6dAKISM",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-sHjYZvuGu-k",
       "platform": "youtube",
