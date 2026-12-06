@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-06T07:37:39Z",
+  "generated_at": "2026-12-06T20:33:35Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-OYQysKcY7NM",
+      "platform": "youtube",
+      "video_id": "OYQysKcY7NM",
+      "title": "More JEFF JARRET Content! 🎸 | REVPRO",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-06T14:00:11+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=OYQysKcY7NM",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-ezifKaIJfr4",
+      "platform": "youtube",
+      "video_id": "ezifKaIJfr4",
+      "title": "When Michael Oku Faced Leon Slater & Leon Cage - This Week In REVPRO History",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-06T11:30:01+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=ezifKaIJfr4",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-FoQi6dAKISM",
       "platform": "youtube",
