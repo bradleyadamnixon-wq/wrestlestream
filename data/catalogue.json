@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-08T18:30:58Z",
+  "generated_at": "2026-12-09T11:27:18Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-Ou_DIhn5-bc",
+      "platform": "youtube",
+      "video_id": "Ou_DIhn5-bc",
+      "title": "Paul Walter Hauser vs. Cody Fluffman | DON GATO'S AGAVE ANARCHY MATCH! | MLW Fusion",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-09T02:15:25+00:00",
+      "type": "Match / segment",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=Ou_DIhn5-bc",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-OehTem3fkY0",
+      "platform": "youtube",
+      "video_id": "OehTem3fkY0",
+      "title": "Backstage Reactions: Live in London 114 | 6th December, 2026",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-08T19:00:13+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=OehTem3fkY0",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-WYdZ5Nj0m5I",
       "platform": "youtube",
