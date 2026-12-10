@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-09T11:27:18Z",
+  "generated_at": "2026-12-10T03:05:46Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-AyyGnXUBi5M",
+      "platform": "youtube",
+      "video_id": "AyyGnXUBi5M",
+      "title": "They Can't Keep Each Other Down! 🤯| REVPRO",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-09T14:00:38+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=AyyGnXUBi5M",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-Ou_DIhn5-bc",
       "platform": "youtube",
@@ -37,7 +52,7 @@
       "id": "yt-WYdZ5Nj0m5I",
       "platform": "youtube",
       "video_id": "WYdZ5Nj0m5I",
-      "title": "Nobody Makes Me Bleed My Own Blood...🩸 Luke Jacobs PUNISHES Isaac Murray! | REVPRO",
+      "title": "Isaac Murray Is Going To Regret This... | REVPRO",
       "promotion": "RevPro",
       "source_id": "revpro",
       "country": "UK",
