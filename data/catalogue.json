@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-11T15:10:27Z",
+  "generated_at": "2026-12-12T09:37:19Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-G4pr2ZAzDTc",
+      "platform": "youtube",
+      "video_id": "G4pr2ZAzDTc",
+      "title": "LaBron Kozone vs. Trevor Lee vs. Diego Hill vs. Flip Sequoyah | FATAL 4-WAY | MLW Fusion",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-12T01:15:07+00:00",
+      "type": "Match / segment",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=G4pr2ZAzDTc",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-_uEWrGlS3cs",
       "platform": "youtube",
