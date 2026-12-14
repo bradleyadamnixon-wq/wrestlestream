@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-13T21:41:25Z",
+  "generated_at": "2026-12-14T14:10:52Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-eUqgA-8nEug",
+      "platform": "youtube",
+      "video_id": "eUqgA-8nEug",
+      "title": "Mayhew Mayhew Comes In HOT! 🔥 | REVPRO",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-14T13:51:51+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=eUqgA-8nEug",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-5u-5Q_syC_0",
       "platform": "youtube",
