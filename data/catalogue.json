@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-15T13:58:04Z",
+  "generated_at": "2026-12-16T08:36:09Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-nlQVIJ9UMGY",
+      "platform": "youtube",
+      "video_id": "nlQVIJ9UMGY",
+      "title": "NOAH Jr GRAND PRIX 2 FINALS: Daiki Odashima vs YO-HEY",
+      "promotion": "Pro Wrestling NOAH",
+      "source_id": "noah",
+      "country": "Japan",
+      "published": "2026-12-16T02:06:08+00:00",
+      "type": "Match / segment",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=nlQVIJ9UMGY",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-km8YjE4-G1Y",
+      "platform": "youtube",
+      "video_id": "km8YjE4-G1Y",
+      "title": "Rebound Lariat vs Rewind Lariat - Which Is Best? | REVPRO",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-15T14:05:38+00:00",
+      "type": "Match / segment",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=km8YjE4-G1Y",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-Ynum1qUQ-dM",
       "platform": "youtube",
