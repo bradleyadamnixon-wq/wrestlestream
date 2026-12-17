@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-17T13:09:36Z",
+  "generated_at": "2026-12-17T22:07:28Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-gQMLYgw42zU",
+      "platform": "youtube",
+      "video_id": "gQMLYgw42zU",
+      "title": "Lizzy Evo Returns! | RevPro Recap: Live In London 114",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-17T16:58:46+00:00",
+      "type": "Highlights",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=gQMLYgw42zU",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-QiakQgbxNAs",
+      "platform": "youtube",
+      "video_id": "QiakQgbxNAs",
+      "title": "Nobody Expected This TNA Star To Show Up... | REVPRO Top 10 Surprise Returns Of 2026",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-17T15:20:18+00:00",
+      "type": "Highlights",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=QiakQgbxNAs",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-9CjWurrKJc4",
       "platform": "youtube",
