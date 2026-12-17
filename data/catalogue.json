@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-17T05:54:53Z",
+  "generated_at": "2026-12-17T13:09:36Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-9CjWurrKJc4",
+      "platform": "youtube",
+      "video_id": "9CjWurrKJc4",
+      "title": "Joe Coffey vs. CJ Gallows | MLW SOUTHERN CROWN CHAMPIONSHIP! | FULL MATCH | MLW Fusion",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-17T02:15:09+00:00",
+      "type": "Full match",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=9CjWurrKJc4",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-8pwrD_coNaM",
+      "platform": "youtube",
+      "video_id": "8pwrD_coNaM",
+      "title": "Shotzi vs. Masha! Good Brothers vs. GBOT! Killer Kross & Místico! | MLW Fusion (Full Episode)",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-17T00:41:46+00:00",
+      "type": "Full show",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=8pwrD_coNaM",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-tJsbkO4NJQU",
       "platform": "youtube",
