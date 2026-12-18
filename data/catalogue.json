@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-18T12:49:48Z",
+  "generated_at": "2026-12-18T22:01:00Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-WVsmzPOGeo8",
+      "platform": "youtube",
+      "video_id": "WVsmzPOGeo8",
+      "title": "Tomohiro Ishii's Rematch With Luke Jacobs - This Week In REVPRO History",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-18T18:00:07+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=WVsmzPOGeo8",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-A-KpqBH5ZXM",
+      "platform": "youtube",
+      "video_id": "A-KpqBH5ZXM",
+      "title": "Jay Joshua Has Us All Worried... | REVPRO",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-18T14:00:20+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=A-KpqBH5ZXM",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-gQMLYgw42zU",
       "platform": "youtube",
