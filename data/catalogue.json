@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-19T12:13:39Z",
+  "generated_at": "2026-12-19T17:09:01Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-L-OyD2TqqqU",
+      "platform": "youtube",
+      "video_id": "L-OyD2TqqqU",
+      "title": "Look At The Size Of This Masked Man! | REVPRO Top 10 Surprise Returns Of 2026",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-19T14:00:31+00:00",
+      "type": "Highlights",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=L-OyD2TqqqU",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-HvLyc7xlG_4",
       "platform": "youtube",
