@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-18T22:01:00Z",
+  "generated_at": "2026-12-19T05:15:41Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-HvLyc7xlG_4",
+      "platform": "youtube",
+      "video_id": "HvLyc7xlG_4",
+      "title": "Austin Aries REACTS to defeating Matt Riddle & Winning the 2026 Opera Cup! | MLW Fusion",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-19T00:15:03+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=HvLyc7xlG_4",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-WVsmzPOGeo8",
       "platform": "youtube",
