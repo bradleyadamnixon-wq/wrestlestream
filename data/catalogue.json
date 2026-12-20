@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-20T12:21:35Z",
+  "generated_at": "2026-12-20T21:38:30Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-le14D5Y9GS0",
+      "platform": "youtube",
+      "video_id": "le14D5Y9GS0",
+      "title": "Tomohiro Ishii Is Not Human! ⏪RevPro Throwback",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-20T14:00:09+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=le14D5Y9GS0",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-nTturoJnhHY",
+      "platform": "youtube",
+      "video_id": "nTturoJnhHY",
+      "title": "NOAH Thanksgiving 2026 | Highlights: Marufuji, KENTA & Sugiura vs Kiyomiya, Inamura & OZAWA",
+      "promotion": "Pro Wrestling NOAH",
+      "source_id": "noah",
+      "country": "Japan",
+      "published": "2026-12-20T12:25:43+00:00",
+      "type": "Highlights",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=nTturoJnhHY",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-8pwrD_coNaM",
       "platform": "youtube",
