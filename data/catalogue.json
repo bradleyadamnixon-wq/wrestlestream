@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-19T21:21:21Z",
+  "generated_at": "2026-12-20T05:04:27Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-8pwrD_coNaM",
+      "platform": "youtube",
+      "video_id": "8pwrD_coNaM",
+      "title": "Shotzi vs. Masha! Good Brothers vs. GBOT! Killer Kross & Místico! | MLW Fusion (Full Episode)",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-19T23:00:07+00:00",
+      "type": "Full show",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=8pwrD_coNaM",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-u1cPnyDowEE",
       "platform": "youtube",
@@ -120,21 +135,6 @@
       "type": "Full match",
       "duration_seconds": null,
       "url": "https://www.youtube.com/watch?v=9CjWurrKJc4",
-      "is_live": false,
-      "embed_allowed": true
-    },
-    {
-      "id": "yt-8pwrD_coNaM",
-      "platform": "youtube",
-      "video_id": "8pwrD_coNaM",
-      "title": "Shotzi vs. Masha! Good Brothers vs. GBOT! Killer Kross & Místico! | MLW Fusion (Full Episode)",
-      "promotion": "MLW",
-      "source_id": "mlw",
-      "country": "USA",
-      "published": "2026-12-17T00:41:46+00:00",
-      "type": "Full show",
-      "duration_seconds": null,
-      "url": "https://www.youtube.com/watch?v=8pwrD_coNaM",
       "is_live": false,
       "embed_allowed": true
     },
