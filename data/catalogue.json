@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-22T00:38:42Z",
+  "generated_at": "2026-12-22T14:04:53Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-3X-V5oc2070",
+      "platform": "youtube",
+      "video_id": "3X-V5oc2070",
+      "title": "The Good Brothers vs. Glasgow Boys On Top | WORLD TAG TITLE WAR! | MLW Fusion",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-22T03:15:30+00:00",
+      "type": "Match / segment",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=3X-V5oc2070",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-yqhutxNQsGs",
+      "platform": "youtube",
+      "video_id": "yqhutxNQsGs",
+      "title": "SHINSUKE NAKAMURA vs Ulka Sasaki",
+      "promotion": "Pro Wrestling NOAH",
+      "source_id": "noah",
+      "country": "Japan",
+      "published": "2026-12-22T02:30:26+00:00",
+      "type": "Match / segment",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=yqhutxNQsGs",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-FVtIzdZCwqU",
       "platform": "youtube",
