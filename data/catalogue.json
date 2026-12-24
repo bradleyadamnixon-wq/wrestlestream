@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-23T22:59:03Z",
+  "generated_at": "2026-12-24T13:56:03Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-L0vsH1v291Q",
+      "platform": "youtube",
+      "video_id": "L0vsH1v291Q",
+      "title": "Shotzi vs. Masha Slamovich | MLW WOMEN'S WORLD CHAMPIONSHIP! (FULL MATCH) | MLW Fusion",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-24T03:51:22+00:00",
+      "type": "Full match",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=L0vsH1v291Q",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-aOV1lblXB5g",
+      "platform": "youtube",
+      "video_id": "aOV1lblXB5g",
+      "title": "Best of MLW 2026, Part 1! Kross vs. Bishop! Aries vs. Lee! | MLW Fusion (Full Episode)",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-24T03:15:02+00:00",
+      "type": "Full show",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=aOV1lblXB5g",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-qhLxgVZSQzk",
       "platform": "youtube",
