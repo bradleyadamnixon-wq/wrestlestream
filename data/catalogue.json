@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-24T22:57:44Z",
+  "generated_at": "2026-12-25T13:50:43Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-twnAC6bRA8E",
+      "platform": "youtube",
+      "video_id": "twnAC6bRA8E",
+      "title": "GHC National Championship: Naomichi Marufuji (c) vs KENOH",
+      "promotion": "Pro Wrestling NOAH",
+      "source_id": "noah",
+      "country": "Japan",
+      "published": "2026-12-25T01:50:23+00:00",
+      "type": "Match / segment",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=twnAC6bRA8E",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-f-PmCSdnthU",
       "platform": "youtube",
