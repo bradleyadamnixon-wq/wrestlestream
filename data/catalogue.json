@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-26T13:08:21Z",
+  "generated_at": "2026-12-26T21:52:09Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-hPw-Y03cvuc",
+      "platform": "youtube",
+      "video_id": "hPw-Y03cvuc",
+      "title": "Kanji and Lizzy Evo Discuss Their Upcoming Title Match",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-26T18:00:02+00:00",
+      "type": "Match / segment",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=hPw-Y03cvuc",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-_KN2PHFRcXg",
+      "platform": "youtube",
+      "video_id": "_KN2PHFRcXg",
+      "title": "Worst Landing Of The Year 💀 | REVPRO Most Shocking Moments Of 2026",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-26T14:00:28+00:00",
+      "type": "Highlights",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=_KN2PHFRcXg",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-twnAC6bRA8E",
       "platform": "youtube",
