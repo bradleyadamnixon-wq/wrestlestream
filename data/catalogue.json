@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-26T21:52:09Z",
+  "generated_at": "2026-12-27T13:21:56Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-5Gp7Gcq3uV8",
+      "platform": "youtube",
+      "video_id": "5Gp7Gcq3uV8",
+      "title": "2026 Was Difficult for JJ Gale... Does Something Need To Change?",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-27T11:20:39+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=5Gp7Gcq3uV8",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-aOV1lblXB5g",
+      "platform": "youtube",
+      "video_id": "aOV1lblXB5g",
+      "title": "Best of MLW 2026, Part 1! Kross vs. Bishop! Aries vs. Lee! | MLW Fusion (Full Episode)",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-26T23:00:08+00:00",
+      "type": "Full show",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=aOV1lblXB5g",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-hPw-Y03cvuc",
       "platform": "youtube",
@@ -75,21 +105,6 @@
       "type": "Full match",
       "duration_seconds": null,
       "url": "https://www.youtube.com/watch?v=L0vsH1v291Q",
-      "is_live": false,
-      "embed_allowed": true
-    },
-    {
-      "id": "yt-aOV1lblXB5g",
-      "platform": "youtube",
-      "video_id": "aOV1lblXB5g",
-      "title": "Best of MLW 2026, Part 1! Kross vs. Bishop! Aries vs. Lee! | MLW Fusion (Full Episode)",
-      "promotion": "MLW",
-      "source_id": "mlw",
-      "country": "USA",
-      "published": "2026-12-24T03:15:02+00:00",
-      "type": "Full show",
-      "duration_seconds": null,
-      "url": "https://www.youtube.com/watch?v=aOV1lblXB5g",
       "is_live": false,
       "embed_allowed": true
     },
