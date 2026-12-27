@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-27T13:21:56Z",
+  "generated_at": "2026-12-27T22:18:26Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-kuvpLQnt_Q0",
+      "platform": "youtube",
+      "video_id": "kuvpLQnt_Q0",
+      "title": "REVPRO Roster Set Their Goals For 2027",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-27T17:30:26+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=kuvpLQnt_Q0",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-92h33mfZHq4",
+      "platform": "youtube",
+      "video_id": "92h33mfZHq4",
+      "title": "Jay Joshua's Highlight of 2026 | REVPRO",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-27T15:38:59+00:00",
+      "type": "Highlights",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=92h33mfZHq4",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-5Gp7Gcq3uV8",
       "platform": "youtube",
