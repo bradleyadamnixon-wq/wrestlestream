@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-29T19:59:17Z",
+  "generated_at": "2026-12-30T19:34:51Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-uP_r-mo8sV8",
+      "platform": "youtube",
+      "video_id": "uP_r-mo8sV8",
+      "title": "He Faked An Injury To Win The Title |  REVPRO Most Shocking Moments Of 2026",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-30T18:44:12+00:00",
+      "type": "Highlights",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=uP_r-mo8sV8",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-XFhsD5ka2IY",
+      "platform": "youtube",
+      "video_id": "XFhsD5ka2IY",
+      "title": "Backstage Reactions: Live in Southampton 45 - Seasons Beatings | 28th December, 2026",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-30T09:00:18+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=XFhsD5ka2IY",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-4xOgBGjmOOk",
       "platform": "youtube",
