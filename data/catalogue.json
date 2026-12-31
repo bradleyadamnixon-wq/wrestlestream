@@ -1,8 +1,23 @@
 {
-  "generated_at": "2026-12-30T19:34:51Z",
+  "generated_at": "2026-12-31T19:52:30Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-fT92nCWk3kM",
+      "platform": "youtube",
+      "video_id": "fT92nCWk3kM",
+      "title": "Francesca FINALLY Watched Beyond The Mat! | The RevP(r)odcast",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2026-12-31T15:58:17+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=fT92nCWk3kM",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt-uP_r-mo8sV8",
       "platform": "youtube",
@@ -30,6 +45,21 @@
       "type": "Other",
       "duration_seconds": null,
       "url": "https://www.youtube.com/watch?v=XFhsD5ka2IY",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-Z1JCeK7Hhk0",
+      "platform": "youtube",
+      "video_id": "Z1JCeK7Hhk0",
+      "title": "Best of MLW 2026, Part 2! Kross vs. Bishop! Aries vs. Riddle! | MLW Fusion (Full Episode)",
+      "promotion": "MLW",
+      "source_id": "mlw",
+      "country": "USA",
+      "published": "2026-12-30T01:25:12+00:00",
+      "type": "Full show",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=Z1JCeK7Hhk0",
       "is_live": false,
       "embed_allowed": true
     },
