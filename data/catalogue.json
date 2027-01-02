@@ -1,8 +1,38 @@
 {
-  "generated_at": "2027-01-01T19:53:46Z",
+  "generated_at": "2027-01-02T18:25:57Z",
   "mode": "public-rss",
   "notice": "YouTube official-source updates. UK restrictions checked only in API mode.",
   "videos": [
+    {
+      "id": "yt-Z-BRbg1Snx8",
+      "platform": "youtube",
+      "video_id": "Z-BRbg1Snx8",
+      "title": "Sha Samuels Is BACK To Take The Championship From Connor Mills | REVPRO Live In London 115",
+      "promotion": "RevPro",
+      "source_id": "revpro",
+      "country": "UK",
+      "published": "2027-01-02T17:41:57+00:00",
+      "type": "Other",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=Z-BRbg1Snx8",
+      "is_live": false,
+      "embed_allowed": true
+    },
+    {
+      "id": "yt-DoIkBs8oNM4",
+      "platform": "youtube",
+      "video_id": "DoIkBs8oNM4",
+      "title": "NOAH “THE NEW YEAR” 2027 | Highlights",
+      "promotion": "Pro Wrestling NOAH",
+      "source_id": "noah",
+      "country": "Japan",
+      "published": "2027-01-02T09:00:10+00:00",
+      "type": "Highlights",
+      "duration_seconds": null,
+      "url": "https://www.youtube.com/watch?v=DoIkBs8oNM4",
+      "is_live": false,
+      "embed_allowed": true
+    },
     {
       "id": "yt--9ARTgBQc3E",
       "platform": "youtube",
